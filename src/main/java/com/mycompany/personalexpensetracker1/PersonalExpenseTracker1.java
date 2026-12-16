@@ -1,0 +1,67 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package com.mycompany.personalexpensetracker1;
+import javax.swing.JOptionPane;
+/**
+ *
+ * @author Shammah
+ */
+public class PersonalExpenseTracker1 {
+
+    public static void main(String[] args) {
+        String expenses = "";
+        double total = 0;
+
+        double food = 0;
+        double transportation = 0;
+        double shopping = 0;
+        double bills = 0;
+        double other = 0;
+
+        int count = 0;
+        int choice = 0;
+
+        while (choice != 5) {
+
+            String menu = JOptionPane.showInputDialog(
+                "PERSONAL EXPENSE TRACKER\n\n" +
+                "1. Add Expense\n" +
+                "2. List Expenses\n" +
+                "3. Total Expenses\n" +
+                "4. Category Summary\n" +
+                "5. Exit\n\n" +
+                "Enter your choice:"
+            );
+
+            if (menu == null) {
+                break;
+            }
+
+            try {
+                choice = Integer.parseInt(menu);
+            } catch (NumberFormatException e) {
+                JOptionPane.showMessageDialog(null, "Invalid choice!");
+                continue;
+            }
+
+            switch (choice) {
+
+                case 1:
+
+                    String description = JOptionPane.showInputDialog(
+                        "Enter expense description:"
+                    );
+
+                    if (description == null) {
+                        break;
+                    }
+
+                    if (description.trim().isEmpty()) {
+                        JOptionPane.showMessageDialog(null,
+                            "Description cannot be empty!");
+                        break;
+                    
+    }
+}
