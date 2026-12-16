@@ -6,7 +6,7 @@ package com.mycompany.personalexpensetracker1;
 import javax.swing.JOptionPane;
 /**
  *
- * @author Shammah
+ * @author 
  */
 public class PersonalExpenseTracker1 {
 
