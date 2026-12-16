@@ -155,6 +155,56 @@ public class PersonalExpenseTracker1 {
 
                     break;
 
+                        case 2:
+
+                    if (count == 0) {
+                        JOptionPane.showMessageDialog(null,
+                            "No expenses recorded!");
+                    } else {
+                        JOptionPane.showMessageDialog(null,
+                            "EXPENSE LIST\n\n" + expenses);
+                    }
+
+                    break;
+
+                        case 3:
+
+                    JOptionPane.showMessageDialog(null,
+                        "TOTAL EXPENSES\n\n" +
+                        "Number of Expenses: " + count + "\n" +
+                        "Total Amount: PHP " + String.format("%.2f", total));
+
+                    break;
+
+                        case 4:
+
+                    JOptionPane.showMessageDialog(null,
+                        "CATEGORY SUMMARY\n\n" +
+                        "Food: PHP " + String.format("%.2f", food) + "\n" +
+                        "Transportation: PHP " + String.format("%.2f", transportation) + "\n" +
+                        "Shopping: PHP " + String.format("%.2f", shopping) + "\n" +
+                        "Bills: PHP " + String.format("%.2f", bills) + "\n" +
+                        "Other: PHP " + String.format("%.2f", other) + "\n\n" +
+                        "Total: PHP " + String.format("%.2f", total));
+
+                    break;
+
+                        case 5:
+
+                    JOptionPane.showMessageDialog(null,
+                        "Thank you for using Personal Expense Tracker!");
+
+                    break;
+
+                    default:
+
+                    JOptionPane.showMessageDialog(null,
+                        "Invalid choice! Please choose 1-5.");
+            }
+        }
+
+        System.exit(0);
+
 
     }
 }
