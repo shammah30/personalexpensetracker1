@@ -114,46 +114,5 @@ public class PersonalExpenseTracker1 {
                                 shopping += amount;
                                 break;
 
-                                case "4":
-                                categoryName = "Bills";
-                                bills += amount;
-                                break;
-
-                            case "5":
-                                categoryName = "Other";
-                                other += amount;
-                                break;
-
-                            default:
-                                JOptionPane.showMessageDialog(null,
-                                    "Invalid category!");
-                                break;
-                        }
-
-                        if (categoryName.equals("")) {
-                            break;
-                        }
-
-                        count++;
-                        total += amount;
-
-                        expenses += "Expense #" + count + "\n" +
-                                    "Description: " + description + "\n" +
-                                    "Category: " + categoryName + "\n" +
-                                    "Amount: PHP " + String.format("%.2f", amount) +
-                                    "\n\n";
-
-                        JOptionPane.showMessageDialog(null,
-                            "Expense added successfully!");
-
-                        
-                    
-                    } catch (NumberFormatException e) {
-                        JOptionPane.showMessageDialog(null,
-                            "Please enter a valid amount!");
-                    }
-
-                    break;
-
     }
 }
