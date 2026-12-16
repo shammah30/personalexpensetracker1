@@ -62,6 +62,7 @@ public class PersonalExpenseTracker1 {
                         JOptionPane.showMessageDialog(null,
                             "Description cannot be empty!");
                         break;
+                    }
 
                         String category = JOptionPane.showInputDialog(
                         "SELECT CATEGORY\n\n" +
@@ -70,16 +71,14 @@ public class PersonalExpenseTracker1 {
                         "3. Shopping\n" +
                         "4. Bills\n" +
                         "5. Other\n\n" +
-                        "Enter category number:"
-                    );
+                        "Enter category number:" );
 
                     if (category == null) {
                         break;
                     }
 
                     String amountInput = JOptionPane.showInputDialog(
-                        "Enter amount:"
-                    );
+                        "Enter amount:" );
 
                     if (amountInput == null) {
                         break;
