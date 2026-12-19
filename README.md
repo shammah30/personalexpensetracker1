@@ -60,5 +60,5 @@ A lightweight Java application built using `JOptionPane` pop-up dialogs. It allo
 
 - **Chenel**
 - **Bayo**
-- **MJ**
+- **Cañeda**
 - **shammah**
